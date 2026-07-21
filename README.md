@@ -4,10 +4,10 @@ Small out-of-tree vLLM bridge for `bosonai/higgs-audio-v3-stt`
 (built and validated on AMD MI210 GPUs).
 
 The checkpoint has a Whisper frontend, a temporal projector and a Qwen3 text
-decoder, but stock vLLM does not register its `HiggsAudio3Model` graph. This
-repo contains the missing glue: audio preprocessing, the encoder and
-projector, audio-token insertion, checkpoint mapping, and the OpenAI-style
-transcription endpoint.
+decoder, but vLLM has no implementation for the complete `HiggsAudio3Model`
+architecture. This repo contains the missing glue: audio preprocessing, the
+encoder and projector, audio-token insertion, checkpoint mapping, and the
+OpenAI-style transcription endpoint.
 
 ## Layout
 
