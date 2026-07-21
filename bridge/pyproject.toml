@@ -6,7 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "higgs-audio3-vllm"
 version = "0.2.0"
 description = "Out-of-tree vLLM bridge for BosonAI Higgs Audio v3 STT"
-authors = [{name = "B-Lounes", email = "lounesbenali.2@gmail.com"}]
 requires-python = ">=3.10"
 dependencies = []
 

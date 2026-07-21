@@ -68,5 +68,3 @@ clips. Generated token suffixes and final text matched, and the same outputs
 were returned through the HTTP endpoint. The deployment profile was also
 brought up as eight independent BF16 replicas on MI210 GPUs. See
 [`docs/validation.md`](docs/validation.md) for the short record.
-
-Author: B-Lounes <lounesbenali.2@gmail.com>
