@@ -1,6 +1,7 @@
 # Higgs Audio v3 on vLLM
 
-Small out-of-tree vLLM bridge for `bosonai/higgs-audio-v3-stt`.
+Small out-of-tree vLLM bridge for `bosonai/higgs-audio-v3-stt`
+(built and validated on AMD MI210 GPUs).
 
 The checkpoint has a Whisper frontend, a temporal projector and a Qwen3 text
 decoder, but stock vLLM does not register its `HiggsAudio3Model` graph. This
